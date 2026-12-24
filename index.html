@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>IoT Weather Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Station Météo IoT</h1>
+
+  <section class="current">
+    <h2>Température et Humidité actuelles</h2>
+    <p>Température : <span id="current-temp">--</span> °C</p>
+    <p>Humidité : <span id="current-hum">--</span> %</p>
+    <button id="fetch-btn">Fetch Now</button>
+  </section>
+
+  <section class="history">
+    <h2>Dernières 24 heures</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date / Heure</th>
+          <th>Température (°C)</th>
+          <th>Humidité (%)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="readings-body"></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
